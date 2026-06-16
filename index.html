@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fida Designer | Bespoke Boutique & Tailoring in Banjara Hills, Hyderabad</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Fida Designer Boutique at Banjara Hills, Hyderabad. Specializing in bridal lehengas, custom designer blouses, kurtas, suits, and sarees. 10+ years of perfect fitting and on-time delivery under Sartaj's expertise.">
+  <meta name="keywords" content="Fida Designer, Boutique Hyderabad, Custom Tailoring Banjara Hills, Designer Blouses, Bridal Lehenga Hyderabad, Saree stitching, Kurtas tailoring, Sartaj Designer">
+  <meta name="author" content="Fida Designer">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="images/favicon.png" onerror="this.style.display='none'">
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Header Section -->
+  <header class="header" id="header">
+    <div class="container">
+      <div class="nav-wrapper">
+        <a href="#home" class="nav-logo" id="navLogo">
+          FIDA DESIGNER
+          <span>Boutique & Tailoring</span>
+        </a>
+        
+        <nav>
+          <ul class="nav-links" id="navLinks">
+            <li><a href="#home" class="nav-link">Home</a></li>
+            <li><a href="#about" class="nav-link">Our Story</a></li>
+            <li><a href="#collections" class="nav-link">Collections</a></li>
+            <li><a href="#why-us" class="nav-link">Why Us</a></li>
+            <li><a href="#reviews" class="nav-link">Reviews</a></li>
+            <li><a href="#contact" class="btn-nav">Book consultation</a></li>
+          </ul>
+        </nav>
+        
+        <button class="menu-toggle" aria-label="Toggle Menu" id="menuToggle">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-content">
+          <span class="hero-subtitle">Bespoke Couture</span>
+          <h1 class="hero-title">Curating Elegance, <br>Tailoring <span>Perfection</span></h1>
+          <p class="hero-description">
+            Hyderabad's premium boutique for custom bridal lehengas, designer blouses, elegant kurtas, and traditional sarees. Handcrafted by Sartaj and her team of master tailors to guarantee the perfect fit, every time.
+          </p>
+          <div class="hero-actions">
+            <a href="#contact" class="btn-primary" id="btnBookNow">Book Consultation</a>
+            <a href="#collections" class="btn-secondary" id="btnViewGallery">Explore Gallery</a>
+          </div>
+        </div>
+        
+        <div class="hero-image-wrapper">
+          <div class="hero-image-border"></div>
+          <div class="hero-image-container">
+            <img src="images/hero.png" alt="Luxurious Fida Designer boutique showroom with ethnic designer wear" loading="eager">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="section section-bg-white reveal" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-images">
+          <img src="images/lehenga.png" alt="Stunning Crimson Bridal Lehenga with gold embroidery details" class="about-img-main">
+          <img src="images/blouse.png" alt="Close-up of fine hand embroidery on designer blouse" class="about-img-sub">
+        </div>
+        <div class="about-content">
+          <span class="section-subtitle">Over a decade of trust</span>
+          <h2 class="section-title" style="text-align: left; margin-bottom: 30px;">The Fida Heritage</h2>
+          <h3>Meet Sartaj & Her Master Craftsmen</h3>
+          <p class="about-text">
+            For nearly 10 years, <strong>Fida Designer</strong> has been a trusted household name for custom tailoring in Banjara Hills. Founded and directed by <strong>Sartaj</strong>, the boutique has dedicated itself to transforming fabrics into breathtaking masterpieces that match our clients' visions exactly.
+          </p>
+          <p class="about-text">
+            We specialize in bespoke ethnic wear—from heavily embellished bridal lehengas and designer blouses to simple, elegant kurtas and suits. Whether it is a wedding, a festive occasion, or everyday premium wear, we take pride in delivering perfect fittings with absolutely hassle-free service.
+          </p>
+          <div class="about-highlight">
+            "We do not just stitch fabrics; we tailor confidence, celebrating the beauty of Indian heritage." — Sartaj
+          </div>
+          
+          <div class="about-stats">
+            <div class="stat-item">
+              <span class="stat-number">10+</span>
+              <span class="stat-label">Years of Craft</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">4.9★</span>
+              <span class="stat-label">Google Rating</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">100%</span>
+              <span class="stat-label">On-Time Delivery</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Collections Section -->
+  <section class="section reveal" id="collections">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Bespoke Catalog</span>
+        <h2 class="section-title">Our Custom Creations</h2>
+      </div>
+      
+      <!-- Filter Controls -->
+      <div class="gallery-filters">
+        <button class="filter-btn active" data-filter="all">All Designs</button>
+        <button class="filter-btn" data-filter="lehengas">Bridal Lehengas</button>
+        <button class="filter-btn" data-filter="blouses">Designer Blouses</button>
+        <button class="filter-btn" data-filter="kurtas">Kurtas & Suits</button>
+        <button class="filter-btn" data-filter="men">Men's wear</button>
+      </div>
+      
+      <!-- Gallery Grid -->
+      <div class="gallery-grid" id="galleryGrid">
+        <!-- Item 1: Bridal Lehenga -->
+        <div class="gallery-item" data-category="lehengas">
+          <div class="gallery-img-box">
+            <img src="images/lehenga.png" alt="Royal Crimson and Gold Bridal Lehenga" loading="lazy">
+            <div class="gallery-overlay">
+              <h4>Royal Crimson Lehenga</h4>
+              <p>Heavy zardosi and gold thread embroidery with custom-made can-can underskirt.</p>
+              <a href="#contact" class="btn-nav" style="margin-top: 15px; color: #fff; border-color: #fff;">Inquire Now</a>
+            </div>
+          </div>
+          <div class="gallery-info">
+            <span class="gallery-tag">Bridal Lehengas</span>
+            <h3 class="gallery-name">Crimson Zardosi Lehenga</h3>
+          </div>
+        </div>
+        
+        <!-- Item 2: Designer Blouse -->
+        <div class="gallery-item" data-category="blouses">
+          <div class="gallery-img-box">
+            <img src="images/blouse.png" alt="Exquisite gold hand embroidered blouse" loading="lazy">
+            <div class="gallery-overlay">
+              <h4>Zardosi Embroidered Blouse</h4>
+              <p>Detailed maggam work, cutwork margins, and luxury tassel details for bridal sarees.</p>
+              <a href="#contact" class="btn-nav" style="margin-top: 15px; color: #fff; border-color: #fff;">Inquire Now</a>
+            </div>
+          </div>
+          <div class="gallery-info">
+            <span class="gallery-tag">Designer Blouses</span>
+            <h3 class="gallery-name">Golden Maggam Blouse</h3>
+          </div>
+        </div>
+        
+        <!-- Item 3: Kurta -->
+        <div class="gallery-item" data-category="kurtas">
+          <div class="gallery-img-box">
+            <img src="images/kurta.png" alt="Pastel pink designer women's kurta" loading="lazy">
+            <div class="gallery-overlay">
+              <h4>Pastel Silk Kurta</h4>
+              <p>Minimalist floral motifs, elegant necklines, and matching custom trousers.</p>
+              <a href="#contact" class="btn-nav" style="margin-top: 15px; color: #fff; border-color: #fff;">Inquire Now</a>
+            </div>
+          </div>
+          <div class="gallery-info">
+            <span class="gallery-tag">Kurtas & Suits</span>
+            <h3 class="gallery-name">Elegant Pastel Kurta Set</h3>
+          </div>
+        </div>
+        
+        <!-- Item 4: Emerald Lehenga (Bridal) -->
+        <div class="gallery-item" data-category="lehengas">
+          <div class="gallery-img-box">
+            <img src="images/hero.png" alt="Luxury showroom mannequin displaying emerald lehenga" loading="lazy">
+            <div class="gallery-overlay">
+              <h4>Emerald Velvet Lehenga</h4>
+              <p>Royal emerald green velvet paired with a soft gold organza dupatta.</p>
+              <a href="#contact" class="btn-nav" style="margin-top: 15px; color: #fff; border-color: #fff;">Inquire Now</a>
+            </div>
+          </div>
+          <div class="gallery-info">
+            <span class="gallery-tag">Bridal Lehengas</span>
+            <h3 class="gallery-name">Emerald Heritage Lehenga</h3>
+          </div>
+        </div>
+
+        <!-- Item 5: Banarasi Blouse -->
+        <div class="gallery-item" data-category="blouses">
+          <div class="gallery-img-box">
+            <img src="images/blouse.png" alt="Royal banarasi silk designer blouse" loading="lazy" style="filter: hue-rotate(90deg);">
+            <div class="gallery-overlay">
+              <h4>Classic Banarasi Silk Blouse</h4>
+              <p>Puff sleeve styling, high-collared neck, and hand-embroidered back buttons.</p>
+              <a href="#contact" class="btn-nav" style="margin-top: 15px; color: #fff; border-color: #fff;">Inquire Now</a>
+            </div>
+          </div>
+          <div class="gallery-info">
+            <span class="gallery-tag">Designer Blouses</span>
+            <h3 class="gallery-name">Heritage Silk Blouse</h3>
+          </div>
+        </div>
+
+        <!-- Item 6: Men's wear -->
+        <div class="gallery-item" data-category="men">
+          <div class="gallery-img-box">
+            <img src="images/kurta.png" alt="Men's classic pathani suit and custom bandhgala jacket" loading="lazy" style="filter: saturate(0.5) brightness(0.9);">
+            <div class="gallery-overlay">
+              <h4>Men's Bespoke Shirts & Kurta</h4>
+              <p>Precisely fitting linen shirts, silk pathani suits, and custom bandhgala jackets.</p>
+              <a href="#contact" class="btn-nav" style="margin-top: 15px; color: #fff; border-color: #fff;">Inquire Now</a>
+            </div>
+          </div>
+          <div class="gallery-info">
+            <span class="gallery-tag">Men's wear</span>
+            <h3 class="gallery-name">Custom Men's Kurta & Shirts</h3>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section (Why Us) -->
+  <section class="section section-bg-white reveal" id="why-us">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Why Fida Designer</span>
+        <h2 class="section-title">The Fida Signature Experience</h2>
+      </div>
+      
+      <div class="features-grid">
+        <!-- Feature 1 -->
+        <div class="feature-card">
+          <div class="feature-icon">
+            <!-- Tailoring Needle SVG -->
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 14h-2v-2h2v2zm0-4h-2V7h2v5z"/>
+            </svg>
+          </div>
+          <h3 class="feature-title">Impeccable Fitting</h3>
+          <p class="feature-desc">Our primary hallmark is the quality of our fittings. Every garment is carefully pinned, measured, and custom-fit to suit your silhouette perfectly.</p>
+        </div>
+        
+        <!-- Feature 2 -->
+        <div class="feature-card">
+          <div class="feature-icon">
+            <!-- Clock SVG -->
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="10"></circle>
+              <polyline points="12 6 12 12 16 14"></polyline>
+            </svg>
+          </div>
+          <h3 class="feature-title">On-Time Delivery</h3>
+          <p class="feature-desc">We respect your timelines. Our boutique functions on a highly disciplined schedule, ensuring that your garments are ready on the promised date.</p>
+        </div>
+        
+        <!-- Feature 3 -->
+        <div class="feature-card">
+          <div class="feature-icon">
+            <!-- Scissors/Craft SVG -->
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="6" cy="6" r="3"></circle>
+              <circle cx="6" cy="18" r="3"></circle>
+              <line x1="20" y1="4" x2="8.12" y2="15.88"></line>
+              <line x1="14.8" y1="14.8" x2="20" y2="20"></line>
+              <line x1="8.12" y1="8.12" x2="12" y2="12"></line>
+            </svg>
+          </div>
+          <h3 class="feature-title">Personalized Design</h3>
+          <p class="feature-desc">Share any design, photo, or sketch from Pinterest/Instagram. Sartaj and her tailors match it with exact craftsmanship and material guidance.</p>
+        </div>
+
+        <!-- Feature 4 -->
+        <div class="feature-card">
+          <div class="feature-icon">
+            <!-- Diamond SVG -->
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M6 3h12l4 6-10 13L2 9z"></path>
+              <path d="M11 3 8 9l4 13 4-13-3-6"></path>
+              <path d="M2 9h20"></path>
+            </svg>
+          </div>
+          <h3 class="feature-title">10+ Years Trust</h3>
+          <p class="feature-desc">Highly reliable and consistent service that has gained us thousands of satisfied regular clients who have become part of the 'Fida family'.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="section reveal" id="reviews">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Client Stories</span>
+        <h2 class="section-title">Loved by Fida Family</h2>
+      </div>
+      
+      <div class="testimonials-slider">
+        <div class="testimonial-container" id="testimonialContainer">
+          <!-- Review 1 -->
+          <div class="testimonial-slide">
+            <span class="quote-icon">“</span>
+            <p class="testimonial-text">
+              I’ve been coming to Fida Designer for almost 10 years now. The service is completely hassle-free, delivery is always on time, and the stitching matches the design shared exactly. I’ve gotten lehengas, suits, sarees, and even men’s shirts and pants stitched here—never been disappointed. Highly reliable and consistent.
+            </p>
+            <h4 class="testimonial-author">Kanika Sharma</h4>
+            <span class="testimonial-role">Loyal Customer (10 years) · Google Review</span>
+          </div>
+          
+          <!-- Review 2 -->
+          <div class="testimonial-slide">
+            <span class="quote-icon">“</span>
+            <p class="testimonial-text">
+              Sartaj is great!!! So glad to have found her. She and her team are fast, efficient and most important of all - excellent work and stitching.
+            </p>
+            <h4 class="testimonial-author">Shanti Pendurthi</h4>
+            <span class="testimonial-role">Local Guide · Google Review</span>
+          </div>
+          
+          <!-- Review 3 -->
+          <div class="testimonial-slide">
+            <span class="quote-icon">“</span>
+            <p class="testimonial-text">
+              Had a really good experience stitching some Kurtas and blouses with Fida Designers. The stitching was good and they delivered in promised timeline, which was really helpful.
+            </p>
+            <h4 class="testimonial-author">Sruthi Baskaran</h4>
+            <span class="testimonial-role">Verified Customer · Google Review</span>
+          </div>
+        </div>
+        
+        <!-- Slider Controls -->
+        <div class="slider-controls">
+          <button class="slider-arrow slider-prev" aria-label="Previous Slide">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="15 18 9 12 15 6"></polyline>
+            </svg>
+          </button>
+          <div class="slider-dots"></div>
+          <button class="slider-arrow slider-next" aria-label="Next Slide">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Location Section -->
+  <section class="section section-bg-white reveal" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Get in Touch</span>
+        <h2 class="section-title">Schedule an Appointment</h2>
+      </div>
+      
+      <div class="contact-grid">
+        <!-- Inquiry Form -->
+        <div class="contact-card-wrapper">
+          <h3>Bespoke Inquiry</h3>
+          <p>Book a consultation slot with Sartaj. Bring your fabrics and design inspirations, and we'll take care of the rest.</p>
+          
+          <div class="form-success-msg" id="formSuccessMsg">
+            Your booking request has been registered! Sartaj & team will get in touch with you shortly on WhatsApp/Call to confirm your slot.
+          </div>
+
+          <form class="booking-form" id="bookingForm">
+            <div class="form-group">
+              <label for="name">Your Name *</label>
+              <input type="text" id="name" class="input-control" placeholder="Enter your full name" required>
+            </div>
+            
+            <div class="form-row">
+              <div class="form-group">
+                <label for="phone">Phone Number *</label>
+                <input type="tel" id="phone" class="input-control" placeholder="E.g., 93910 98979" required>
+              </div>
+              <div class="form-group">
+                <label for="service">Service Required *</label>
+                <select id="service" class="input-control" required>
+                  <option value="" disabled selected>Select service</option>
+                  <option value="lehenga">Bridal Lehenga Stitching</option>
+                  <option value="blouse">Designer Blouse Stitching</option>
+                  <option value="kurta">Kurta & Suits Tailoring</option>
+                  <option value="saree">Saree Stitching & Draping Setup</option>
+                  <option value="men">Men's Shirts & Pants</option>
+                  <option value="custom">Other Custom Design</option>
+                </select>
+              </div>
+            </div>
+            
+            <div class="form-group">
+              <label for="message">Design Details / Special Instructions</label>
+              <textarea id="message" class="input-control" placeholder="Share any specific design ideas, borders, padding details, or timelines here..."></textarea>
+            </div>
+            
+            <button type="submit" class="btn-primary" style="width: 100%; border: 0; cursor: pointer;">Schedule Appointment</button>
+          </form>
+        </div>
+        
+        <!-- Contact & Maps Detail -->
+        <div class="contact-info-panel">
+          <div class="info-details">
+            <!-- Info Item: Address -->
+            <div class="info-item">
+              <div class="info-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </div>
+              <div class="info-content">
+                <h4>Address</h4>
+                <p>8-2-616/D/1, 52, Rd Number 11, Mithila Nagar, Banjara Hills, Hyderabad, Telangana 500034</p>
+              </div>
+            </div>
+            
+            <!-- Info Item: Phone -->
+            <div class="info-item">
+              <div class="info-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+              </div>
+              <div class="info-content">
+                <h4>Call & WhatsApp</h4>
+                <p><a href="tel:09391098979">093910 98979</a></p>
+              </div>
+            </div>
+            
+            <!-- Info Item: Hours -->
+            <div class="info-item">
+              <div class="info-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <polyline points="12 6 12 12 16 14"></polyline>
+                </svg>
+              </div>
+              <div class="info-content">
+                <h4>Store Hours</h4>
+                <p>Open Daily: 10:30 AM — 9:00 PM<br><span style="color: var(--primary-burgundy); font-weight: 600;">Open Today · Closes 9:00 PM</span></p>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Embedded Map Card -->
+          <div class="map-card">
+            <iframe 
+              src="https://maps.google.com/maps?q=Fida%20Designer%20Road%20Number%2011%20Banjara%20Hills%20Hyderabad&t=&z=16&ie=UTF8&iwloc=&output=embed"
+              allowfullscreen="" 
+              loading="lazy">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h3>FIDA DESIGNER<span>Bespoke Couture</span></h3>
+          <p>
+            We blend traditional Indian hand embroidery with contemporary designs to craft the perfect wardrobe for you. Tailored meticulously, delivered on time.
+          </p>
+        </div>
+        
+        <div class="footer-col">
+          <h4 class="footer-title">Our Services</h4>
+          <ul class="footer-links">
+            <li><a href="#collections">Bridal Lehengas</a></li>
+            <li><a href="#collections">Designer Blouses</a></li>
+            <li><a href="#collections">Kurtas & Suits</a></li>
+            <li><a href="#collections">Saree Stitching</a></li>
+            <li><a href="#collections">Men's Tailoring</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-col">
+          <h4 class="footer-title">Business Hours</h4>
+          <ul class="hours-list">
+            <li><span class="day">Mon - Sat</span> <span class="time">10:30 AM - 9:00 PM</span></li>
+            <li><span class="day">Sunday</span> <span class="time" style="color: var(--accent-gold-light);">Closed</span></li>
+          </ul>
+        </div>
+        
+        <div class="footer-col">
+          <h4 class="footer-title">Address & Info</h4>
+          <ul class="footer-contact-info">
+            <li>
+              <span>Mithila Nagar, Road Number 11, Banjara Hills, Hyderabad, 500034</span>
+            </li>
+            <li>
+              <strong>Phone:</strong> <a href="tel:09391098979" style="color: var(--accent-gold-light);">093910 98979</a>
+            </li>
+            <li>
+              <strong>Google Rating:</strong> <span>4.9 / 5.0 (63 Reviews)</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2026 Fida Designer. All Rights Reserved. Crafted with passion in Hyderabad.</p>
+        
+        <div class="social-links">
+          <a href="#" class="social-link" aria-label="Facebook">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+            </svg>
+          </a>
+          <a href="#" class="social-link" aria-label="Instagram">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+          </a>
+          <a href="#" class="social-link" aria-label="WhatsApp">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script Integration -->
+  <script src="script.js"></script>
+</body>
+</html>
